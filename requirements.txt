@@ -1,0 +1,14 @@
+flake8
+black
+# FastAPI / Pydantic v2 호환 (odmantic 1.0.2 요구사항 충족)
+fastapi>=0.115,<0.116
+starlette>=0.38,<0.39
+pydantic>=2.5.2,<3
+
+# 서버
+uvicorn>=0.30,<0.31
+
+# 템플릿 / HTTP 클라이언트 / SSL
+jinja2>=3.0,<4.0
+aiohttp>=3.10.0
+certifi
